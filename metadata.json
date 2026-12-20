@@ -1,0 +1,6 @@
+{
+  "name": "COSMIC LAB",
+  "description": "An interactive science simulation platform for exploring particle physics, earth science, astronomy, astrophysics, meteorology, and microbiology in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
